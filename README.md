@@ -2,17 +2,17 @@
 
 Drop in an image of a clinic floor plan and get it back as a furnished 3D model that you can walk through. Floor3D reads the dimensions printed on the drawing to set the scale, finds the walls, partitions, doors, windows and room names, recognises the furniture symbols and puts everything in place. It all happens in your browser, and the drawing never leaves your device.
 
-**[Run it in your browser](https://t9t9.github.io/Floor3D/)** · [Watch the 30-second video](https://t9t9.github.io/Floor3D/media/floor3d.mp4) · [Screenshots](#screenshots)
+**[Run it in your browser](https://t9t9.github.io/floor3d/)** · [Watch the 30-second video](https://t9t9.github.io/floor3d/media/floor3d.mp4) · [Screenshots](#screenshots)
 
-[![A tour of Floor3D: upload, reading, the 3D model, dimensions, comparison, walking, styles, editing, teaching a symbol and the phone layout](media/preview.webp)](https://t9t9.github.io/Floor3D/media/floor3d.mp4)
+[![A tour of Floor3D: upload, reading, the 3D model, dimensions, comparison, walking, styles, editing, teaching a symbol and the phone layout](media/preview.webp)](https://t9t9.github.io/floor3d/media/floor3d.mp4)
 
 ## Run it
 
-1. Open [t9t9.github.io/Floor3D](https://t9t9.github.io/Floor3D/). The page is a single file of about 7 MB.
+1. Open [t9t9.github.io/floor3d](https://t9t9.github.io/floor3d/). The page is a single file of about 7 MB.
 2. Click the sample drawing, or upload your own floor plan as PNG, JPG or WebP. You can also drop or paste an image.
 3. Wait while it reads the drawing. The plan shown here took about 10 seconds on a desktop PC.
 
-The sample is the drawing used in the video and in every screenshot ([image file](https://t9t9.github.io/Floor3D/media/demo-plan.png)). "Sunnyhill Demo Clinic" is fictional and was drawn for this page.
+The sample is the drawing used in the video and in every screenshot ([image file](https://t9t9.github.io/floor3d/media/demo-plan.png)). "Sunnyhill Demo Clinic" is fictional and was drawn for this page.
 
 **Offline:** save [`index.html`](index.html) and double-click it. It needs no server, installation or internet connection.
 
