@@ -9,10 +9,10 @@ Drop in an image of a clinic floor plan and get it back as a furnished 3D model 
 ## Run it
 
 1. Open [t9t9.github.io/Floor3D](https://t9t9.github.io/Floor3D/). The page is a single file of about 7 MB.
-2. Upload a floor plan as PNG, JPG or WebP. You can also drop or paste an image.
+2. Click the sample drawing, or upload your own floor plan as PNG, JPG or WebP. You can also drop or paste an image.
 3. Wait while it reads the drawing. The plan shown here took about 10 seconds on a desktop PC.
 
-No plan at hand? Save the [demo drawing](https://t9t9.github.io/Floor3D/media/demo-plan.png) and upload that. It is the one used in the video and in every screenshot. "Sunnyhill Demo Clinic" is fictional and was drawn for this page.
+The sample is the drawing used in the video and in every screenshot ([image file](https://t9t9.github.io/Floor3D/media/demo-plan.png)). "Sunnyhill Demo Clinic" is fictional and was drawn for this page.
 
 **Offline:** save [`index.html`](index.html) and double-click it. It needs no server, installation or internet connection.
 
@@ -39,8 +39,8 @@ No plan at hand? Save the [demo drawing](https://t9t9.github.io/Floor3D/media/de
 ## Screenshots
 
 ### Upload
-![Home screen with the upload button](media/screenshots/01-upload.jpg)
-One button to start. The interface is in English, with Korean one click away.
+![Home screen with the upload button and the sample drawing](media/screenshots/01-upload.jpg)
+Upload your own plan, or click the sample drawing to see the result right away. The interface is in English, with Korean one click away.
 
 ### Reading the drawing
 ![The floor plan with detected dimensions, walls, doors and windows highlighted, and a progress bar at the bottom](media/screenshots/02-reading.jpg)
