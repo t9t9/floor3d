@@ -1,22 +1,37 @@
 # Floor3D
 
-Drop in an image of a clinic floor plan and get it back as a furnished 3D model that you can walk through. Floor3D reads the dimensions printed on the drawing to set the scale, finds the walls, partitions, doors, windows and room names, recognises the furniture symbols and puts everything in place. It all happens in your browser, and the drawing never leaves your device.
+Drop in an image of a clinic floor plan and get it back as a furnished 3D model that you can walk through. Floor3D reads the dimensions printed on the drawing to set the scale, finds the walls, partitions, doors, windows and room names, recognises the furniture symbols and puts everything in place. It all happens in your browser, and the drawing never leaves your device. On a phone, the AR mode stands the finished model on your own table through the camera.
 
 **[Run it in your browser](https://t9t9.github.io/floor3d/)** · [Watch the 30-second video](https://t9t9.github.io/floor3d/media/floor3d.mp4) · [Screenshots](#screenshots)
 
-[![A tour of Floor3D: upload, reading, the 3D model, dimensions, comparison, walking, styles, editing, teaching a symbol and the phone layout](media/preview.webp)](https://t9t9.github.io/floor3d/media/floor3d.mp4)
+[![A tour of Floor3D: upload, reading, the 3D model, dimensions, comparison, walking, styles, editing, teaching a symbol, the phone layout and AR](media/preview.webp)](https://t9t9.github.io/floor3d/media/floor3d.mp4)
 
 ## Run it
 
 1. Open [t9t9.github.io/floor3d](https://t9t9.github.io/floor3d/). The page is a single file of about 7 MB.
 2. Click the sample drawing, or upload your own floor plan as PNG, JPG or WebP. You can also drop or paste an image.
-3. Wait while it reads the drawing. The plan shown here took about 10 seconds on a desktop PC.
+3. Wait while it reads the drawing. The plan shown here took about 3 seconds on a desktop PC. Allow more time on a phone.
 
 The sample is the drawing used in the video and in every screenshot ([image file](https://t9t9.github.io/floor3d/media/demo-plan.png)). "Sunnyhill Demo Clinic" is fictional and was drawn for this page.
 
 **Offline:** save [`index.html`](index.html) and double-click it. It needs no server, installation or internet connection.
 
-**Browser:** use an up-to-date browser with WebGL 2. It has been tested in Chrome on Windows, with the phone layout tested in Chrome's phone mode.
+**Browser:** use an up-to-date browser with WebGL 2. It has been tested in Chrome on Windows, with the phone layout and AR tested in Chrome's phone mode rather than on a real phone.
+
+## AR mode
+
+Turn a drawing into a model first, then press **AR** and allow the camera. There are two ways to place it:
+
+- **On a table or floor:** point the camera at the surface and tap. Drag to move the model, pinch to resize it and twist to turn it.
+- **On the printed drawing:** point the camera at a print of the same drawing. The model stands on it by itself, wall on wall.
+
+Then walk around it, lean in to look into the rooms, change the interior style or take a photo.
+
+- Open the page at its `https://` address. Phones do not give the camera to a page opened from a file.
+- The page follows the surface in the camera picture itself, so there is no app to install and no AR hardware is needed.
+- The camera picture is used on your device only and is never uploaded.
+- The surface needs something to see, such as wood grain, a book or a sheet of paper. A bare white or shiny table gives it nothing to hold on to.
+- On a table, the model's size is whatever you make it. Only a printed drawing gives it the drawing's own scale.
 
 ## Which drawings work
 
@@ -34,7 +49,10 @@ The sample is the drawing used in the video and in every screenshot ([image file
 | Walk and look around | `W` `A` `S` `D` and drag, `Shift` to hurry | Left stick and drag |
 | Change the interior style | `1` `2` `3` or the thumbnails | Thumbnails |
 | Edit furniture | Click, then drag. `R` rotates, `Delete` removes, `Ctrl`+`Z` undoes | Tap, then use the panel |
-| Leave the walk | `Esc` | **Back to model** |
+| Start AR | **AR** | **AR** |
+| Place the model in AR | Click | Tap |
+| Move, resize, turn it in AR | Drag, wheel, `Shift`-drag | Drag, pinch, twist |
+| Leave the walk or AR | `Esc` | **Back to model** |
 
 ## Screenshots
 
@@ -96,6 +114,14 @@ Save a clean picture like this one, or export the whole model as a GLB file for 
 ### On a phone
 ![Three phone screens: home, model and walking](media/screenshots/15-phone.jpg)
 The layout changes to large buttons at the bottom, touch gestures for the model and an on-screen stick for walking.
+
+### AR on a table
+![Three phone screens: aiming at a desk, the model standing on it, and the same model in another interior style](media/screenshots/18-ar-on-table.jpg)
+Aim, tap, and the clinic stands on your desk with its shadow. It stays in place while you move around it. The desk in the AR pictures is a computer-generated test scene.
+
+### AR on the printed drawing
+![The 3D model standing exactly on a printed floor plan lying on a table](media/screenshots/17-ar-on-drawing.jpg)
+Point the camera at the printed drawing and the model rises from it, lined up with the walls on the paper.
 
 ### In Korean
 ![The interface in Korean](media/screenshots/16-korean.jpg)
